@@ -1,0 +1,160 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "admin",
+      "role": "ADMIN",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-30T13:09:42.3898456+03:00",
+      "lastSeen": "2026-11-30T13:16:33.0278577+03:00"
+    },
+    {
+      "id": 2,
+      "name": "Ваня",
+      "role": "WORKER",
+      "status": "PENDING",
+      "createdAt": "2026-11-30T13:09:42.3898456+03:00",
+      "lastSeen": null
+    },
+    {
+      "id": 3,
+      "name": "Глаша",
+      "role": "WORKER",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-30T13:10:15.4413211+03:00",
+      "lastSeen": "2026-11-30T13:15:52.8699554+03:00"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "seed-1",
+      "vin": "AAAAA11A1AA111111",
+      "model": "Omoda C5",
+      "option": "1.5 L turbo AAAA4A11A 111AAA FWD",
+      "equipment": "Ultimate",
+      "statusSap": "DRV",
+      "status": "НЗП",
+      "location": "Республика Беларусь/ испытания",
+      "mileage": 10,
+      "scheduleNumber": "",
+      "archive": false,
+      "color": "#ffffff",
+      "colorName": "белый",
+      "zoneId": "z-bel",
+      "spot": "",
+      "photos": [
+        "https://images.unsplash.com/photo-1503376763036-066120622c74?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+        "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format\u0026fit=crop\u0026w=1600\u0026q=80",
+        "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format\u0026fit=crop\u0026w=1600\u0026q=80"
+      ],
+      "entries": [
+        {
+          "id": "seed-1-e1",
+          "kind": "comment",
+          "source": "excel",
+          "text": "Имеет повреждения на крышке багажника (не критично).\nБланк проверки пройден.\nНа испытания в Беларусь",
+          "author": "Импорт Excel",
+          "createdAt": "2026-11-30T13:09:42.3898456+03:00",
+          "attachments": []
+        },
+        {
+          "id": "seed-1-h1",
+          "kind": "history",
+          "source": "excel",
+          "text": "Автомобиль получен с линии и поставлен на парковку 1.",
+          "author": "Импорт Excel",
+          "createdAt": "2026-11-30T13:09:42.3898456+03:00",
+          "attachments": []
+        }
+      ],
+      "updatedAt": "2026-11-30T13:09:42.3898456+03:00"
+    }
+  ],
+  "zones": [
+    {
+      "id": "z-kaluga",
+      "name": "Калуга / наша парковка",
+      "kind": "parking",
+      "lat": 54.5293,
+      "lon": 36.2754,
+      "city": "Калуга",
+      "capacity": 24
+    },
+    {
+      "id": "z-nami",
+      "name": "НАМИ / испытания",
+      "kind": "test",
+      "lat": 55.807,
+      "lon": 37.452,
+      "city": "Москва",
+      "capacity": 0
+    },
+    {
+      "id": "z-bron",
+      "name": "Бронницы / испытания",
+      "kind": "test",
+      "lat": 55.4204,
+      "lon": 38.2656,
+      "city": "Бронницы",
+      "capacity": 0
+    },
+    {
+      "id": "z-bel",
+      "name": "Республика Беларусь / испытания",
+      "kind": "test",
+      "lat": 53.9006,
+      "lon": 27.559,
+      "city": "Минск",
+      "capacity": 0
+    }
+  ],
+  "audit": [
+    {
+      "id": 5,
+      "ts": "2026-11-30T13:10:38.4077083+03:00",
+      "actor": "Глаша",
+      "actorRole": "WORKER",
+      "action": "LOGIN",
+      "target": "Глаша",
+      "details": "Вход в систему"
+    },
+    {
+      "id": 4,
+      "ts": "2026-11-30T13:10:29.4535739+03:00",
+      "actor": "admin",
+      "actorRole": "ADMIN",
+      "action": "STATUS_CHANGE",
+      "target": "Глаша",
+      "details": "PENDING → ACTIVE"
+    },
+    {
+      "id": 3,
+      "ts": "2026-11-30T13:10:15.4413211+03:00",
+      "actor": "Глаша",
+      "actorRole": "WORKER",
+      "action": "REGISTER",
+      "target": "Глаша",
+      "details": "Заявка на регистрацию, роль WORKER"
+    },
+    {
+      "id": 2,
+      "ts": "2026-11-30T13:09:52.9081593+03:00",
+      "actor": "admin",
+      "actorRole": "ADMIN",
+      "action": "LOGIN",
+      "target": "admin",
+      "details": "Вход в систему"
+    },
+    {
+      "id": 1,
+      "ts": "2026-11-30T13:09:42.3898456+03:00",
+      "actor": "system",
+      "actorRole": "ADMIN",
+      "action": "SEED",
+      "target": "admin",
+      "details": "Создан стартовый администратор admin / admin123"
+    }
+  ],
+  "nextUserId": 4,
+  "nextAudId": 6
+}
